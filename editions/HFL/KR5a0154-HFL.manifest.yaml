@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0154/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0154/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 龍虎手鑑圖
+  date: '2015-08-28 23:39:14.513764'
+  source:
+    repository: kanripo
+    path: KR5a0154
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0154_000-HFL.yaml, hash: 'sha256:bfeb9b5d94571b5d26c4a55b32a5ca3340a7dda3f753f17401df96c4b08ab64c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0154_000-HFL.markers.yaml, hash: 'sha256:01447a047830d6b727bd7e9cefae0eaf97dd1485afb325055f86ec48e5124e23'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0154_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 539
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:f62790ce2e9cfc9231caff67f00dbd2765d7dd5a99ecd45276b19d3068d2100d

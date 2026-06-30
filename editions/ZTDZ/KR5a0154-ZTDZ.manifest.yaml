@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0154/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0154/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 龍虎手鑑圖
+  date: '2015-08-28 23:39:14.513764'
+  source:
+    repository: kanripo
+    path: KR5a0154
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0154_000-ZTDZ.yaml, hash: 'sha256:b1a3ad14dde5a0cc67e8efb23be19093cb594dca70db13679951fec21cc9c2ea'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0154_000-ZTDZ.markers.yaml, hash: 'sha256:5b8d41eb2309e442ba964e8268b2b770b943fcce6f7c4554c9ede5e2cf1aa416'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0154_SJB_000-030116b
+    span:
+    - body
+    - 0
+    - 539
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:9a9675bac543b72aabac83bd15ba418185b7a7bcead6c8d362774703320d8544
